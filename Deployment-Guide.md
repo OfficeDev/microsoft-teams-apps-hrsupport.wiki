@@ -225,4 +225,4 @@ Repeat the steps above but with the file Manifest\manifest_sme.json. Name the re
 
 # Troubleshooting
 
-Please see our  [Troubleshooting](/wiki/Troubleshooting.md)  page.
+Please see our  [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Troubleshooting)  page.
