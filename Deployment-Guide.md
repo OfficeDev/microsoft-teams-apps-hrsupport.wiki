@@ -27,19 +27,19 @@ Register two Azure AD applications in your tenant's directory: one for the tab i
     - **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
     -  Leave the "Redirect URI" field blank.
     
-![Azure AD App registration](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_creation.png)
+![Azure AD App registration](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_creation.PNG)
 
 3.  Click on the "Register" button.
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
 
-![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/azure-config-app-step3.png)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/azure-config-app-step3.PNG)
 
 
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 
 
-![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_secret.png)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_secret.PNG)
 
 
 7.  Once the client secret is created, copy its **Value**; we will need it later.
@@ -61,7 +61,7 @@ At this point you have 4 unique values:
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
 
-![Image](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_overview.png)
+![Image](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_overview.PNG)
 
 
 **Step 2: Deploy to your Azure subscription**
@@ -148,11 +148,11 @@ Use the following values when connecting to the QnA service:
 -   **Azure subscription name**: The Azure subscription to which the ARM template was deployed.
 -   **Azure QnA service**: The QnA service created during the deployment. This is the same as the "Base resource name"; for example, if you chose "contosohrsupport" as the base name, the QnA Maker service will be named contosohrsupport.
 
-![Screenshot of Settings](/wiki/images/KBCreation.png)
+![Screenshot of Settings](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/KBCreation.png)
 
 After [publishing the knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/tutorials/create-publish-query-in-portal#publish-to-get-knowledge-base-endpoints), note the knowledge base ID (see screenshot).
 
-![Screenshot of Publishing Page](/wiki/images/kb_publishing.png)
+![Screenshot of Publishing Page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/kb_publishing.png)
 
 Remember the knowledge base ID: we will need it in the next step.
 
