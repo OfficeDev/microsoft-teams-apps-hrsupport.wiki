@@ -1,4 +1,4 @@
-![Architecture Image](/wiki/images/architecture_overview.png)
+![Architecture Image](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/architecture_overview.png)
 
 The **HR Support** application has the following main components:
 
