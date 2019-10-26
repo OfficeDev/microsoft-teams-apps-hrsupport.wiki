@@ -32,7 +32,7 @@ Please verify whether the images are existing in blob storage.
 - Open storage explorer & expand Blob Containers
 - Check for the images, if doesn't exists, please click on upload button and   upload the images.
 
-![Troubleshooting](/wiki/images/DropDown_Image_Troubleshooting.png)
+![Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/DropDown_Image_Troubleshooting.png)
 
 
 **Didn't find your problem here?**
@@ -51,7 +51,7 @@ Please go to app-insights and check for errors.
 - Open Logs (Analytics)
 -  Select Time Range & fire the query from different tables like exceptions, customEvent etc. like below:
 
-![Troubleshooting](/wiki/images/TelemetryAnalytics.png)
+![Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/TelemetryAnalytics.png)
 
 
 **Didn't find your problem here?**
@@ -71,7 +71,7 @@ Please go to app-insights and check for errors.
 - Open Logs (Analytics)
 -  Select Time Range & fire the query from different tables like exceptions, customEvent etc. like below:
 
-![Troubleshooting](/wiki/images/TelemetryAnalytics.png)
+![Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/TelemetryAnalytics.png)
 
 
 **Didn't find your problem here?**

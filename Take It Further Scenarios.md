@@ -5,7 +5,7 @@ Questions that require filter or multi turns. Example: Same question can have di
 -   click on “View Options” and then select “Show metadata”.
 -   Next, select the + sign to add the key-value pair.
 
-![KB MultiTurnUI](/wiki/images/KB_MultiTurnUI.png)
+![KB MultiTurnUI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/KB_MultiTurnUI.png)
 
 For Ex: if you want the KB to be setup based on region and enable the KB answer user question depending on the user’s region, you can add the metadata as Region: US for the QnA pairs pertaining to the US region.
 
@@ -23,12 +23,12 @@ For Ex: if you want the KB to be setup based on region and enable the KB answer 
 -   Open [Microsoft Azure Explorer](https://portal.azure.com)
 -   Navigate to same azure blob storage which was setup during deployment and select “tileimages” container
 
-![Azure Blob UI](/wiki/images/UploadBlobUI.png)
+![Azure Blob UI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/UploadBlobUI.png)
 
 -   Upload new images in this container
 -   Open the associated configurator web app. You will be able to see the new images when adding/editing a tile under the Image Url section in the data grid.   
  
- ![Azure Blob UI](/wiki/images/HelpTilesGridUI.png)
+ ![Azure Blob UI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/HelpTilesGridUI.png)
 
 **Pros:**  No code changes required and the updated images will be immediately visible to the config User in the config web app.
 

@@ -27,19 +27,19 @@ Register two Azure AD applications in your tenant's directory: one for the tab i
     - **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
     -  Leave the "Redirect URI" field blank.
     
-![Azure AD App registration](/wiki/images/multitenant_app_creation.png)
+![Azure AD App registration](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_creation.png)
 
 3.  Click on the "Register" button.
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
 
-![Azure AD Overview page](/wiki/images/azure-config-app-step3.png)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/azure-config-app-step3.png)
 
 
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 
 
-![Azure AD Overview page](/wiki/images/multitenant_app_secret.png)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_secret.png)
 
 
 7.  Once the client secret is created, copy its **Value**; we will need it later.
@@ -61,14 +61,14 @@ At this point you have 4 unique values:
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
 
-![Image](/wiki/images/multitenant_app_overview.png)
+![Image](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/multitenant_app_overview.png)
 
 
 **Step 2: Deploy to your Azure subscription**
 
 1.  Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](/wiki/images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-faqplusplus-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-faqplusplus-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2.  When prompted, log in to your Azure subscription.
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -162,19 +162,19 @@ Remember the knowledge base ID: we will need it in the next step.
 2. Go to the configuration app, which is at https://[BaseResourceName]-config.azurewebsites.net. For example, if you chose “contosohrsupport” as the base name, the configuration app will be at https://contosohrsupport-config.azurewebsites.net.
 3. You will be prompted to login with your credentials. Make sure that you log in with an account that is in the list of users allowed to access the configuration app.
 
-![Image1](/wiki/images/configurator_teamid.png)
+![Image1](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/configurator_teamid.png)
 
 4. Get the link to the team with your experts from the Teams client. To do so, open Microsoft Teams, and navigate to the team. Click on the "..." next to the team name, then select "Get link to team".
 
-![Image2](/wiki/images/get-link-to-Team.png)
+![Image2](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/get-link-to-Team.png)
 
 Cick on "Copy" to copy the link to the clipboard.
 
-![Image3](/wiki/images/link-to-team.png)
+![Image3](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/link-to-team.png)
 
 5. Paste the copied link into the "Team Id" field, then press "OK".
 
-![Image4](/wiki/images/configurator_teamid.png)
+![Image4](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/configurator_teamid.png)
 
 
 6. Enter the QnA Maker knowledge base ID into the "Knowledge base ID" field, then press "OK".
@@ -201,7 +201,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 5.  In the "validDomains" section, replace the <<appDomain>> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosohrsupport" as the base name, change the placeholder to contosohrsupport.azurewebsites.net.
 6.  Copy the manifest_enduser.json file to a file named manifest.json.
 
-![Image5](/wiki/images/ManifestUI.png)
+![Image5](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/ManifestUI.png)
 
 7.  Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 

@@ -18,7 +18,7 @@ One can ask the bot a question and the bot responds with an answer if it is cont
 
 An end-user interacting with HR Support:
 
-![HR Support (experts view)](/wiki/images/Bot.png)
+![HR Support (experts view)](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Bot.png)
 
 **HR Support Tab**
 
@@ -26,7 +26,7 @@ HR Support is a tab added in HR Support bot which shows all the recommended link
 
 The UI for HR Support is shown below:
 
-![HR Support tab](/wiki/images/Tab.png)
+![HR Support tab](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Tab.png)
 
 **Configurator Web App:**
 
@@ -34,14 +34,14 @@ The configurator Application is an Admin application in which Admin can Add, Upd
 
 Configurator Web App UI :
 
-![Configurator Web App](/wiki/images/configurator.png)
+![Configurator Web App](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/configurator.png)
 
--   [Solution overview](/wiki/SolutionOverview)
+-   [Solution overview](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/SolutionOverview)
 
-      -   [Data stores](/wiki/Datastore)
-      -   [Cost estimate](/wiki/costestimates)
+      -   [Data stores](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Datastore)
+      -   [Cost estimate](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/costestimates)
 
 -   Deploying the app
 
-    -   [Deployment guide](/wiki/DeployementGuide)
-    -  [Troubleshooting](/wiki/troubleshooting)
+    -   [Deployment guide](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/DeployementGuide)
+    -  [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/troubleshooting)
