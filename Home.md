@@ -38,10 +38,10 @@ Configurator Web App UI :
 
 -   [Solution overview](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Solution Overview.md)
 
-      -   [Data stores](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Data Stores.md)
-      -   [Cost estimate](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Cost Estimates.md)
+      -   [Data stores](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Data Stores)
+      -   [Cost estimate](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Cost Estimates)
 
 -   Deploying the app
 
-    -   [Deployment guide](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Deployment-Guide.md)
+    -   [Deployment guide](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Deployment-Guide)
     -  [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Troubleshooting)
