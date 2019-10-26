@@ -18,7 +18,7 @@ One can ask the bot a question and the bot responds with an answer if it is cont
 
 An end-user interacting with HR Support:
 
-![HR Support (experts view)](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Bot.png)
+![HR Support (experts view)](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Bot.PNG)
 
 **HR Support Tab**
 
@@ -26,7 +26,7 @@ HR Support is a tab added in HR Support bot which shows all the recommended link
 
 The UI for HR Support is shown below:
 
-![HR Support tab](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Tab.png)
+![HR Support tab](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/Tab.PNG)
 
 **Configurator Web App:**
 
