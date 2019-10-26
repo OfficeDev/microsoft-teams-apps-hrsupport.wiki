@@ -44,4 +44,4 @@ Configurator Web App UI :
 -   Deploying the app
 
     -   [Deployment guide](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Deployment-Guide.md)
-    -  [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Troubleshooting.md)
+    -  [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/Troubleshooting)
