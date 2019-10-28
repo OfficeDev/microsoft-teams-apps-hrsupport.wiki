@@ -4,7 +4,8 @@ The app uses the following data stores:
 1. Azure Storage Account  
 - [Table] Storage for bot related configurations (welcome message, KbId, TeamId, and grid data that contains bot tab tiles related information)  
 - [Table] For tracking all of the requests and the necessary actions that impact a request - i.e. request is assigned to a SME.  
-2. Blob storage contains images that we are showing in drop-down list in configurator web app while configuring the tile.
+- [Table] To store the Help images and their blob URL path. 
+2. Blob storage store the help images available in web configuration application and Help tab. 
 
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 
