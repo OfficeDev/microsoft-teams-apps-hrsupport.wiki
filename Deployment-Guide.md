@@ -13,7 +13,7 @@ To begin, you will need:
 -   Application Insights
 
 -   A team in Microsoft Teams with your group of experts. (You can add and remove team members later!)
--   A copy of the HR Support app GitHub repo (Git Url)([https://github.com/OfficeDev/microsoft-teams-faqplusplus-app](https://github.com/OfficeDev/microsoft-teams-faqplusplus-app))
+-   A copy of the HR Support app GitHub repo ([https://github.com/OfficeDev/microsoft-teams-hrsupport-app](https://github.com/OfficeDev/microsoft-teams-hrsupport-app))
 -   A reasonable set of Question and Answer pairs to set up the knowledge base for the bot.
 
 **Step 1: Register Azure AD applications**
