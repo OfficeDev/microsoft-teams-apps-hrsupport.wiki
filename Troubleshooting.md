@@ -75,4 +75,4 @@ Please go to app-insights and check for errors.
 
 
 **Didn't find your problem here?**
-Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-faqplusplus-app/issues/new)
+Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/issues/new)
