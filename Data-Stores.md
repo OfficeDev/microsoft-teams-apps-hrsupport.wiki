@@ -38,6 +38,7 @@ The **HelpInfo** table stores data about the necessary configurations that are r
 ## [](/wiki/Datastore#ticketinfo-table)Tickets Table
 
 The **Tickets** table stores data about tickets (or requests) that are posted to the SME Team by the bot on behalf of a user. Each row in the table has the following columns:  
+
 | Attribute | Comment |  
 |--|--|  
 |PartitionKey |This represents the partition key of the azure storage table|  
