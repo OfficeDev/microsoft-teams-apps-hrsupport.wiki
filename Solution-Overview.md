@@ -37,3 +37,31 @@ From this simple web interface, app administrators can:
 -   Set the knowledge base to query
 -   Set the welcome message that's sent to all users
 -   Set the content of the HR Support tab
+
+Each help tile will have the following attributes: 
+- Title (Mandatory)
+- Image URL (Mandatory - User can select images from dropdown)
+- Redirect URL (Mandatory)
+- Description (Mandatory)
+- Tags (Mandatory - Maximum 5 tags and with each tag should have maximum 20 characters and each tags must be separated by comma with no space between them) 
+
+
+Config users can add multiple tags to each help tiles. The tags should be in a single word with no space and is required to find out relevant help link based on user query.
+
+Tag matching in the bot is performed based on ranking mechanism where each help title will be ranked based on the number of tags matched. In case of two or more tiles are assigned the same rank, the first tile by sequence among the list will be shown to the user.  
+
+For e.g. – User query is “What is the reporting policy for new hire during training period?”. Consider there are 3 Help titles each having list of tags like below (from HelpInfo table) –  
+
+|Title|Tags|
+|---|---|
+|Careers|Training, Job, Hire|
+|Leave Calendar|Leave, approval, holidays|
+|Agility|Agile, Scrum, Reporting|
+
+Based on the ranking mechanism below, ‘Careers’ has the maximum tags matched and hence has highest rank which will be shown to end user.   
+
+|Title|Tags|Tags matched|Rank|
+|---|---|---|---|
+|Careers|Training, Job, Hire|2|1|
+|Leave Calendar|Leave, approval, holidays|0|3|
+|Agility|Agile, Scrum, Reporting|1|2|
