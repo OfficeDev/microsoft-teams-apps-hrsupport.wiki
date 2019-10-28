@@ -1,14 +1,8 @@
 
--   **Knowledge base quality:** A good bot experience for your end users is critically depended upon the quality of your knowledge base. Please refer to this links on helpful best practices on how to set up useful knowledge bases.
-    
-    -   [https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices)
-    -   [https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/cognitive-services/QnAMaker/Concepts/best-practices.md](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/cognitive-services/QnAMaker/Concepts/best-practices.md)
-
+-   **Knowledge base quality:** A good bot experience for your end users is critically depended upon the quality of your knowledge base. Please refer to this [link](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/best-practices) on helpful best practices on how to set up useful knowledge bases.
 Tip: If you don't have the complete knowledge base ready, here is a [Teams Frequently Asked Questions Link](https://support.office.com/en-us/article/faq-f4644010-d5fa-4055-b42a-6a5317316e18) that works well with QnA Maker.
 
--   **Allow non-developers to edit Knowledge Base:** Instructions here to grant Owner/Contributor to the Cognitive service and allow non dev to edit KB from QnAMaker portal. Please refer to below link to grant access:
-
-    -   [https://docs.microsoft.com/en-us/azure/cognitive-services/QnAMaker/how-to/collaborate-knowledge-base](https://docs.microsoft.com/en-us/azure/cognitive-services/QnAMaker/how-to/collaborate-knowledge-base)
+-   **Allow non-developers to edit Knowledge Base:** Instructions here to grant Owner/Contributor to the Cognitive service and allow non dev to edit KB from QnAMaker portal. Please refer to the [link](https://docs.microsoft.com/en-us/azure/cognitive-services/QnAMaker/how-to/collaborate-knowledge-base) to grant access:
 
 -   **Managing user expectations:** The bot always keeps the end user apprised of the status of their requests. For example, the bot will notify end user any time the status changes (e.g. from unassigned to assigned). You should also leverage the help tab text to define and set expectations for requestors. For example, if you goal is to answer all queries within 24 hours, mention that within the help tab.
     
