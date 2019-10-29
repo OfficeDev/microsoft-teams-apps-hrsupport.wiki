@@ -51,11 +51,22 @@ Pin an existing HR policy site as a tab
 
 
  1. Open App Studio on Teams by clicking on the three dots icon found in the left-hand ribbon on Teams. You will see the app you want to edit in the list of recently created apps in App Studio
+ 
+ ![Azure Blob UI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/app-studio.png)
+ 
  2. If the App that you are looking for is not there, Click on Import an Exiting App and navigate to the physical location of the [manifest](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/blob/master/Manifest/manifest_enduser.json) file and click on OK
+ 
+ ![Azure Blob UI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/app-studio2.png)
+ 
  3. Once you open the app in App Studio, go to Capabilities > Tabs
- 4. Click on Add a personal tab and enter the following details
+ 
+ ![Azure Blob UI](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/app-studio3.png)
+ 
+ 4. Click on Add a personal tab and enter the following details and click on Save
      -  Name -  the name shown on the tab, 
      - Entity ID  - A user-defined ID that uniquely identifies the tab
      - Content URL - The content URL to show in the tab
      - WebsiteURL - The URL to the full chrome content to display in the default browser
  5. Ensure the URLs you add are referenced in the ValidDomains section of the manifest. If the domains are not added,it could result in a blank tab
+ 
+ If you need any more details on adding static tabs, please check the documentation provided [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/tabs/tabs-static)
