@@ -44,12 +44,11 @@ Register two Azure AD applications in your tenant's directory: one for the tab i
 
 7.  Once the client secret is created, copy its **Value**; we will need it later.
 
-8.  Go back to “App registrations”, then repeat steps 2-3 to create another Azure AD application for the configuration app.   
+8.  Go back to “App registrations”, then repeat steps 2-3 to create another Azure AD application for the configuration app.  
+    - **Name**:  The name of your configuration app. We advise appending “Configuration” to the name of this app; for example, “HR Support Configuration”.
+    - **Supported account types**: Select "Account in this organizational directory only"
+    - Leave the "Redirect URI" field blank for now.  
 9.  Now go to your app registrations, then go to **Authentication** and   check the checkbox **ID tokens** and **Access tokens** for Bot App and Only **ID tokens** for Configurator App.
-
-10.  **Name**: The name of your configuration app. We advise appending “Configuration” to the name of this app; for example, “HR Support Configuration”.
-11.  **Supported account types**: Select "Account in this organizational directory only"
-12.  Leave the "Redirect URI" field blank for now. 
 
 At this point you have 4 unique values:
 
