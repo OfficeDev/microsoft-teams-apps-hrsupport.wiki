@@ -112,7 +112,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 **Step 3: Set up authentication for the configuration app**
 
 1.  Note the location of the configuration app that you deployed, which is https://[BaseResourceName]-config.azurewebsites.net. For example, if you chose "contosohrsupport" as the base name, the configuration app will be at https://contosohrsupport-config.azurewebsites.net
-2.  Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
+2.  Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 3.  Click on the configuration app in the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
 4.  Add a new entry to "Redirect URIs":
 
@@ -124,7 +124,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 **Set up authentication for the bot tab app**
 1.  Note the location of the Bot app that you deployed, which is https://[BaseResourceName].azurewebsites.net. For example, if you chose "contosohrsupport" as the base name, the Bot app will be at https://contosohrsupport.azurewebsites.net
-2.  Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
+2.  Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 3.  Click on the Bot app in the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
 4.  Add a new entry to "Redirect URIs" with adding /help/signin : like https://[BaseResourceName].azurewebsites.net/help/signin
 
