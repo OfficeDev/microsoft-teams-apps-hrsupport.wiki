@@ -48,7 +48,6 @@ Register two Azure AD applications in your tenant's directory: one for the tab i
     - **Name**:  The name of your configuration app. We advise appending “Configuration” to the name of this app; for example, “HR Support Configuration”.
     - **Supported account types**: Select "Account in this organizational directory only"
     - Leave the "Redirect URI" field blank for now.  
-9.  Now go to your app registrations, then go to **Authentication** and   check the checkbox **ID tokens** and **Access tokens** for Bot App and Only **ID tokens** for Configurator App.
 
 At this point you have 4 unique values:
 
@@ -165,9 +164,7 @@ Remember the knowledge base ID: we will need it in the next step.
 
 4. Get the link to the team with your experts from the Teams client. To do so, open Microsoft Teams, and navigate to the team. Click on the "..." next to the team name, then select "Get link to team".
 
-![Image2](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/get-link-to-Team.png)
-
-Cick on "Copy" to copy the link to the clipboard.
+Click on "Copy" to copy the link to the clipboard.
 
 ![Image3](https://github.com/OfficeDev/microsoft-teams-hrsupport-app/wiki/images/link-to-team.png)
 
